@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- VERSION : vintus-ordinateur 2027 V277 GitHub (index.html à la racine du dépôt biblio-eng/site-vintus) -->
+<!-- VERSION : vintus-ordinateur 2027 V278 GitHub (index.html à la racine du dépôt biblio-eng/site-vintus) -->
 <html lang='fr'>
   <head>
   <script>document.documentElement.classList.add('pre-entree','entree-attente');</script>
@@ -1632,7 +1632,8 @@
       html.pre-entree #scene1 .indic-glisse,html.pre-entree #scene1 .rangee,html.pre-entree .scene .monstre,html.pre-entree .scene .laisse-page,html.pre-entree .scene .dompteur,html.pre-entree .scene .dompteur-mains,html.pre-entree .navbar,html.pre-entree #guide{visibility:hidden !important;}
       #accueil .noir,#accueil.charge .noir{background:#000 !important;opacity:0;transition:opacity .9s ease;}
       /* V277 : tant que l'image d'entrée n'est pas arrivée, écran noir (ni ciel, ni lune, ni scène) ; elle apparaît ensuite en fondu */
-      html.entree-attente #accueil .noir{opacity:1 !important;}
+      html.entree-attente #accueil .noir{opacity:1 !important;background:linear-gradient(#000102 0%,#02040b 30%,#060b1d 62%,#0c1228 85%,#131930 100%) !important;}  /* V278 : pendant l'attente, dégradé de nuit (mêmes teintes que le ciel du site) au lieu du noir */
+      html.pre-entree #ciel{visibility:hidden;}  /* V278 : ni ciel ni lune tant que l'écran d'entrée est là ; ils reviennent à l'entrée dans le site */
       #accueil .titre{display:none !important;}
       #accueil{justify-content:flex-end;padding-bottom:9vh;box-sizing:border-box;}
       #accueil .chargement{margin-top:0;background:rgba(24,32,37,.93);border-radius:16px;padding:12px 22px 10px;box-shadow:0 0 22px rgba(0,0,0,.6);}
